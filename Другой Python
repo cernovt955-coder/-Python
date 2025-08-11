@@ -1,0 +1,23 @@
+first_name= input
+last_name= input
+«Вас зовут: last_name first_name»
+
+ 
+num
+num
+num 
+num
+num
+num
+num
+num
+num
+num
+num
+
+my age=21
+my age=24
+print
+
+my_name="Андрей"
+print("Привет, " + name)
